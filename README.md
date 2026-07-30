@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Yousef 👋
 
-<!--
-**YousefDmour/YousefDmour** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
+- AI & Data Science Student
+- Interested in Machine Learning and Data Analysis
+- Building real-world data projects
 
-Here are some ideas to get you started:
+## 🛠 Skills
+- Python
+- SQL
+- Pandas
+- NumPy
+- Matplotlib
+- Web Scraping
+- Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Current Projects
+- Job Market Analysis Dashboard (Coming Soon)
+- E-commerce Price Analysis (Coming Soon)
+
+## 📚 Currently Learning
+- Portfolio Development
+- Advanced Data Science
+
+## 📫 Connect with Me
+- Email: yousefdmour002@gmail.com
