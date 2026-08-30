@@ -14,10 +14,6 @@
 - Web Scraping
 - Machine Learning
 
-## 📂 Current Projects
-- Job Market Analysis Dashboard (Coming Soon)
-- E-commerce Price Analysis (Coming Soon)
-
 ## 📚 Currently Learning
 - Portfolio Development
 - Advanced Data Science
